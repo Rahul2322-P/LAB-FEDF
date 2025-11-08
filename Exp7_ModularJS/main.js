@@ -1,0 +1,1 @@
+import {books} from './books.js';import {cart,addToCart} from './cart.js';books.forEach(b=>addToCart(b));console.log('Cart:',cart);

@@ -1,0 +1,1 @@
+export const cart=[];export function addToCart(b){cart.push(b);}

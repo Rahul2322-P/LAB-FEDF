@@ -1,0 +1,1 @@
+async function getWeather(){const r=await fetch('https://api.open-meteo.com/v1/forecast?latitude=17.38&longitude=78.48&current_weather=true');const d=await r.json();document.getElementById('res').textContent='Temp: '+d.current_weather.temperature+'°C';}

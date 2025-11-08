@@ -1,0 +1,1 @@
+export const books=[{title:'React Basics',price:500},{title:'JS Advanced',price:600}];
